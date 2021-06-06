@@ -1,5 +1,7 @@
 This page helps AiiDA users migrate API calls between the REST API built into `aiida-core` and the GraphQL API of this plugin.
 
+Most of the listed calls are taken from the [aiida-core documentation](https://aiida.readthedocs.io/projects/aiida-core/en/latest/reference/rest_api.html).
+
 ### General
 * http://localhost:5000/api/v4/server/endpoints => docs link
 
