@@ -32,6 +32,10 @@ Most of the listed calls are taken from the [aiida-core documentation](https://a
 * http://localhost:5000/api/v4/computers/5d490d77
 * http://localhost:5000/api/v4/computers/?scheduler_type=in="slurm","pbs"
 * http://localhost:5000/api/v4/computers?orderby=+name
+* http://localhost:5000/api/v4/computers/page/1?
+* http://localhost:5000/api/v4/computers/page/1?perpage=5
+* http://localhost:5000/api/v4/computers/page
+
 
 ### Users
 * http://localhost:5000/api/v4/users/
